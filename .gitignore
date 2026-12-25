@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# PyInstaller build artifacts
+build/
+dist/
+*.spec
+
+# Runtime / user data
+game.log
+savegame.json
+settings.json
+progress.json
+records.json
+profile.json
+high_score.txt
+stats_export.csv
+history_export.csv
+last_game.txt
+words_*.txt
+
+# OS / desktop
+.directory
+.DS_Store
+Thumbs.db
